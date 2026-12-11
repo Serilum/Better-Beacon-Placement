@@ -1,6 +1,6 @@
 package com.serilum.betterbeaconplacement.util;
 
-import com.natamus.collective.functions.BlockFunctions;
+import com.serilum.collective.functions.BlockFunctions;
 import net.minecraft.core.BlockPos;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.entity.item.ItemEntity;

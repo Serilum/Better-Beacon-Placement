@@ -1,6 +1,6 @@
 package com.serilum.betterbeaconplacement.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.betterbeaconplacement.util.Reference;
 
 import java.util.Arrays;
